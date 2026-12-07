@@ -1,0 +1,11 @@
+project: savantenvs/hlsdl
+target: fuzz_media_playlist
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_media_playlist/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_media_playlist
+    libfuzzer: true
+    timeout: 5

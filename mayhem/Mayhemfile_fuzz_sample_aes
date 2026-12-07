@@ -1,0 +1,10 @@
+project: savantenvs/hlsdl
+target: fuzz_sample_aes
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sample_aes/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_sample_aes @@
+    timeout: 5

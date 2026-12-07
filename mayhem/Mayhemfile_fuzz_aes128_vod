@@ -1,0 +1,11 @@
+project: savantenvs/hlsdl
+target: fuzz_aes128_vod
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_aes128_vod/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_aes128_vod
+    libfuzzer: true
+    timeout: 5
